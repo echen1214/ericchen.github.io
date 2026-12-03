@@ -9,6 +9,6 @@ venue: 'J. Chem. Inf. Model.'
 slidesurl: /files/fine_tuning_diffdock_poster.pdf
 paperurl: /files/fine_tuning_diffdock_paper.pdf
 # bibtexurl: ''
-citation: 'Chen, E. A., Greene, J. & Zhang, Y. (2025). "Fine-Tuning DiffDock-L for Allosteric Kinase Docking" J. Chem. Inf. Model. Article ASAP DOI: 10.1021/acs.jcim.5c02846'
+citation: 'Chen, E. A., Green, J. & Zhang, Y. (2026). "Fine-Tuning DiffDock-L for Allosteric Kinase Docking" J. Chem. Inf. Model. 66 (6), 3036–3048. DOI: 10.1021/acs.jcim.5c02846'
 ---
 
